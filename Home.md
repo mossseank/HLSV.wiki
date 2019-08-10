@@ -13,7 +13,7 @@ An (incomplete) feature matrix:
 |HLSV Feature|Replaces/Improves from GLSL|
 |:-:|:-|
 |Single source file|<ul><li>All shader stages are now in the same source file.</li><li>Inter-stage variables and interfaces are now trivial, no more `layout(location=...)` mismatches.</li><li>No need to rewrite the same shader interface statements for every single stage.</li></ul>|
-|Significantly lower verbosity|<ul><li>Complete replacement of unnecessarily verbose `layout(...)` statements.</li><li>Shorter keywords that are still clear in meaning.</li></ul>|
+|Significantly lower verbosity|<ul><li>Complete replacement of unnecessarily verbose `layout(...)` statements.</li><li>Shorter keywords that are still clear in meaning.</li><li>A reduced set of types, limited to the smaller main set of types used in 95% of GLSL programs.</li></ul>|
 |Syntactic Sugar|<ul><li>Limited type inference and support for C++-like initializer lists (`{ ... }`).</li><li>Built-in variables now start with `$` to mark them as special, instead of the OpenGL-centric, confusing `gl_`.</li></ul>|
 |Detailed multi-format reflection|GLSL and the Vulkan SDK currently have terrible and incomplete reflection support (good luck trying to tell the difference between types of samplers and textures) that outputs only in a human readable format. The HLSV compiler generates fully-featured and detailed reflection information about shader programs and their interfaces, in both human-readable and binary machine-consumable formats.|
 
