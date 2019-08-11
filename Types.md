@@ -46,10 +46,10 @@ The casting rules for HLSV types (identical to GLSL casting) is somewhat complex
   * When casting vectors, each component will be cast individually to the new type
 * Implicit casting chain: `int` -> `uint` -> `float` -> `double`
   * Explicit casting is required when moving against the direction of this chain
-* Booleans cannot be cast to or from in any case
+* Boolean types cannot be cast to or from any other type
 
 ## Construction
 
 Constructing types is done by writing a function call, where the function name is the type name to construct. If the constructor has only one argument, then it is treated like an explicit cast, if possible. For vectors, a single scalar value will set all components of the vector to the value. For matrices, a single scalar value will set the diagonal values in the matrix to that value.
 
-If there are multiple arguments to the constructor, then a very simple rule is checked: if the sum of the components of the arguments is equal to the number of components in the type, then the construction is considered valid. If the component count is not equal, then the construction will throw a compiler error. When constructing in this fashion, the components are filled in from the arguments in order (matrices are row-major).
+If there are multiple arguments to the constructor, then a very simple rule is checked: if the sum of the components of the arguments is equal to the number of components in the type, then the construction is considered valid. If the component count is not equal, then the construction will throw a compiler error. When constructing in this fashion, the components are filled in from the arguments in order.
