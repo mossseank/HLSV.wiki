@@ -19,4 +19,8 @@ An (incomplete) feature matrix:
 
 # Writing and Using HLSV
 
+Note that this wiki will not teach you what a shader program is, how to write them, or how to use them in a Vulkan application. It will only provide an overview on the HLSV language and toolset for those who are already familiar with shaders. You should already know GLSL or HLSL, how they apply and are used in Vulkan, at how to use SPIR-V modules. There are plenty of resources online to learn the above.
+
+* [[Quick Guide]]
+
 # Understanding and Using the HLSV Source Code
